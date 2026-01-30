@@ -1,0 +1,94 @@
+*{
+  padding:0px;
+  margin:0px;
+  box-sizing: border-box;
+}
+
+#wrapper{
+  width:100vw;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items: center;
+  background-color: bisque;
+}
+
+.container{
+  width:50%;
+  height: 50%;
+  overflow: hidden;
+  display:grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  border-radius: 20px;
+}
+
+#imdiv{
+  grid-column-start: 1;
+  grid-column-end: 2;
+}
+
+#img{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+}
+
+.data{
+  grid-column-start: 2;
+  grid-column-end: 3;
+  padding-left: 40px;
+  padding-top:30px;
+  padding-right:60px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.price-section {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.current-price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: rgb(2, 118, 2);
+}
+
+.old-price {
+  font-size: 1.2rem;
+  color: #999;
+}
+
+h2 {
+  letter-spacing: 0.3em;
+  font-weight: 400;
+  font-size:15px;
+  color:grey;
+}
+
+button{
+  border-radius:8px;
+  background-color: rgb(2, 118, 2);
+  height: 50px;
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  gap: 12px;
+}
+
+h3{
+  color: white;
+}
+
+h1{
+  font-size: 40px;
+  padding-right:20px;
+}
+
+.data p#ntext{
+  color: gray ;
+  font-size: 20px ;
+}
